@@ -15,8 +15,9 @@ export default {
     extend: {
       fontFamily: {
         sans: ["DM Sans", "system-ui", "sans-serif"],
-        display: ["Playfair Display", "Georgia", "serif"],
+        display: ["DM Sans", "system-ui", "sans-serif"],
         serif: ["Georgia", "serif"],
+        hindi: ["Noto Sans Devanagari", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -61,6 +62,12 @@ export default {
         forest: "hsl(var(--forest))",
         mint: "hsl(var(--mint))",
         sage: "hsl(var(--sage))",
+        hindi: {
+          sun: "hsl(var(--hindi-sun))",
+          lilac: "hsl(var(--hindi-lilac))",
+          mint: "hsl(var(--hindi-mint))",
+          rose: "hsl(var(--hindi-rose))",
+        },
         status: {
           available: "hsl(var(--status-available))",
           limited: "hsl(var(--status-limited))",
